@@ -1,26 +1,261 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --font-sans: var(--font-geist-sans);
+  --font-serif: var(--font-playfair);
+  --font-mono: var(--font-geist-mono);
+
+  /* Premium Rajasthan-inspired palette */
+  --color-navy: #0A192F;
+  --color-navy-light: #132A4A;
+  --color-gold: #C5A46E;
+  --color-gold-dark: #A17E47;
+  --color-cream: #F8F5F0;
+  --color-slate: #1E2937;
+  --color-slate-light: #475569;
+  --color-terracotta: #B4533C;
+  --color-white: #FFFFFF;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
+  --color-background: #F8F5F0;
+  --color-foreground: #0F172A;
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+/* Elegant base typography */
+body {
+  font-family: var(--font-geist-sans);
+}
+
+h1, h2, .heading-serif {
+  font-family: var(--font-playfair);
+}
+
+/* Premium component styles */
+.nav-link {
+  position: relative;
+  transition: color 0.2s ease;
+}
+
+.nav-link:after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 1px;
+  bottom: -2px;
+  left: 0;
+  background-color: var(--color-gold);
+  transition: width 0.3s ease;
+}
+
+.nav-link:hover:after,
+.nav-link.active:after {
+  width: 100%;
+}
+
+.btn-primary {
+  background-color: var(--color-navy);
+  color: white;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.btn-primary:hover {
+  background-color: var(--color-navy-light);
+  transform: translateY(-1px);
+}
+
+.btn-gold {
+  background-color: var(--color-gold);
+  color: var(--color-navy);
+  transition: all 0.3s cubic-bezier(0.4, 0.0, 0.2, 1);
+}
+
+.btn-gold:hover {
+  background-color: var(--color-gold-dark);
+  color: white;
+  transform: translateY(-1px);
+}
+
+.btn-outline {
+  border: 1px solid var(--color-navy);
+  color: var(--color-navy);
+  transition: all 0.3s cubic-bezier(0.4, 0.0, 0.2, 1);
+}
+
+.btn-outline:hover {
+  background-color: var(--color-navy);
+  color: white;
+}
+
+.section-heading {
+  font-family: var(--font-playfair);
+  letter-spacing: -0.02em;
+}
+
+/* Project card premium styles */
+.project-card {
+  transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1), 
+              box-shadow 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  overflow: hidden;
+}
+
+.project-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 25px 50px -12px rgb(0 0 0 / 0.25);
+}
+
+.project-card img {
+  transition: transform 0.7s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.project-card:hover img {
+  transform: scale(1.08);
+}
+
+/* Business card */
+.business-card {
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.business-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--color-gold);
+}
+
+/* Stats */
+.stat-number {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Form styles */
+.form-input {
+  background: white;
+  border: 1px solid #D1D5DB;
+  transition: all 0.2s ease;
+}
+
+.form-input:focus {
+  outline: none;
+  border-color: var(--color-gold);
+  box-shadow: 0 0 0 3px rgba(197, 164, 110, 0.1);
+}
+
+.form-input.error {
+  border-color: var(--color-terracotta);
+}
+
+/* Filter tabs */
+.filter-tab {
+  padding: 8px 20px;
+  border-radius: 9999px;
+  font-size: 0.875rem;
+  font-weight: 500;
+  transition: all 0.2s ease;
+  border: 1px solid transparent;
+}
+
+.filter-tab.active {
+  background-color: var(--color-navy);
+  color: white;
+}
+
+.filter-tab:not(.active) {
+  background-color: white;
+  color: var(--color-slate);
+  border-color: #E5E7EB;
+}
+
+.filter-tab:not(.active):hover {
+  border-color: var(--color-gold);
+  color: var(--color-navy);
+}
+
+/* Modal */
+.modal {
+  animation: modalEnter 0.2s cubic-bezier(0.32, 0.72, 0, 1);
+}
+
+@keyframes modalEnter {
+  from {
+    opacity: 0;
+    transform: translateY(20px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+/* Smooth scroll */
+html {
+  scroll-behavior: smooth;
 }
+
+/* Mobile menu */
+.mobile-menu {
+  animation: slideDown 0.3s cubic-bezier(0.32, 0.72, 0, 1);
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Elegant divider */
+.divider-gold {
+  height: 1px;
+  background: linear-gradient(to right, transparent, var(--color-gold), transparent);
+}
+
+/* Testimonial */
+.testimonial {
+  transition: all 0.3s ease;
+}
+
+/* Leadership photo frame */
+.leader-card img {
+  transition: transform 0.5s ease;
+}
+
+.leader-card:hover img {
+  transform: scale(1.05);
+}
+
+/* Location cards */
+.location-card {
+  border-left: 4px solid var(--color-gold);
+}
+
+/* Responsive image handling */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Contact Speed Dial & Back To Top Animations */
+.contact-dial__item {
+  opacity: 0;
+  transform: translateY(16px);
+  animation: dialItemIn 0.3s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+  animation-delay: calc(var(--i) * 60ms);
+}
+
+@keyframes dialItemIn {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.back-to-top {
+  transition: all 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+

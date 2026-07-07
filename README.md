@@ -1,22 +1,41 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Stepnova Pvt Ltd — Premium Portfolio Website
+
+**Next.js** corporate portfolio for Stepnova Pvt Ltd — Bhilwara & Jaipur, Rajasthan.
+
+A modern, elegant and significantly better multi-page website than the competitor (https://www.camelliagroup.co.in).
+
+## Pages
+- `/` — Stunning home with hero, businesses, featured projects, stats, locations, testimonials
+- `/about` — Company story, milestones, leadership, values
+- `/businesses` — Four verticals with signature projects
+- `/projects` — Filterable gallery + search. Dynamic detail pages at `/projects/[slug]`
+- `/contact` — Fully functional enquiry form + offices + map
+
+## Tech & Features
+- Next.js 16 (App Router) + TypeScript + Tailwind CSS 4
+- Framer Motion animations + Sonner toasts
+- Beautiful Rajasthan premium design language
+- Fully responsive + elegant mobile navigation
+- Dynamic project pages (static generated)
+- Working contact form with great UX
 
 ## Getting Started
 
-First, run the development server:
-
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open http://localhost:3000
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+For production:
+
+```bash
+npm run build
+npm start
+```
+
+See [grok.md](./grok.md) for detailed architecture, design decisions and implementation notes.
 
 This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
