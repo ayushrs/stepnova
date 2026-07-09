@@ -18,7 +18,7 @@ const slides: Slide[] = [
   {
     image: "https://images.unsplash.com/photo-1566073771259-6a8506099945?w=2000&q=85",
     title: "Stepnova Heritage Palaces",
-    subtitle: "Rajasthan’s finest 5-star heritage hotel experiences",
+    subtitle: "Rajasthan’s finest 5-star heritage hotel experiencess",
     location: "Jaipur",
     ctaText: "Explore the Hotel",
     ctaLink: "/projects/stepnova-heritage-palace"
