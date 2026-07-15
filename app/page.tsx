@@ -1,8 +1,8 @@
 "use client";
 
 import Link from 'next/link';
-import { ArrowRight, MapPin } from 'lucide-react';
-import { projects, businesses } from './lib/utils';
+import { ArrowRight } from 'lucide-react';
+import { projects, businesses, offices, Project } from './lib/utils';
 import ProjectCard from './components/ProjectCard';
 import BusinessCard from './components/BusinessCard';
 import Stats from './components/Stats';
@@ -10,7 +10,6 @@ import Testimonials from './components/Testimonials';
 import HeroSlider from './components/HeroSlider';
 import { useState } from 'react';
 import ProjectModal from './components/ProjectModal';
-import { Project } from './lib/utils';
 
 export default function Home() {
   const [modalProject, setModalProject] = useState<Project | null>(null);
@@ -85,22 +84,24 @@ export default function Home() {
           </div>
 
           <div className="lg:col-span-7 grid md:grid-cols-2 gap-5">
-            <div className="location-card bg-white p-8 rounded-3xl border border-[#E5E7EB]">
-              <div className="font-semibold text-2xl tracking-tight mb-1">Bhilwara</div>
-              <div className="text-[#C5A46E] text-sm tracking-widest mb-6">HEADQUARTERS</div>
-              <div className="space-y-1 text-sm text-[#334155]">
-                Industrial Area, Bhilwara<br />Rajasthan 311001<br /><br />
-                +91 94140 12345
+            {offices.map((office) => (
+              <div key={office.city} className="location-card bg-white p-8 rounded-3xl border border-[#E5E7EB]">
+                <div className="font-semibold text-2xl tracking-tight mb-1">{office.city}</div>
+                <div className="text-[#C5A46E] text-sm tracking-widest mb-6">{office.shortLabel}</div>
+                <div className="space-y-1 text-sm text-[#334155]">
+                  {office.lines.map((line) => (
+                    <span key={line}>
+                      {line}
+                      <br />
+                    </span>
+                  ))}
+                  <br />
+                  <a href={office.phoneHref} className="hover:text-[#C5A46E] transition-colors">
+                    {office.phone}
+                  </a>
+                </div>
               </div>
-            </div>
-            <div className="location-card bg-white p-8 rounded-3xl border border-[#E5E7EB]">
-              <div className="font-semibold text-2xl tracking-tight mb-1">Jaipur</div>
-              <div className="text-[#C5A46E] text-sm tracking-widest mb-6">CORPORATE OFFICE</div>
-              <div className="space-y-1 text-sm text-[#334155]">
-                C-Scheme, Jaipur<br />Rajasthan 302001<br /><br />
-                +91 141 406 7788
-              </div>
-            </div>
+            ))}
           </div>
         </div>
       </section>

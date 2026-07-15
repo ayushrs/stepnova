@@ -11,8 +11,8 @@ interface Stat {
 
 const stats: Stat[] = [
   { number: 11, suffix: '', label: 'Hotels, Schools & Hospitals' },
-  { number: 28, suffix: '', label: 'Lakh Sq. Ft. Developed' },
-  { number: 14, suffix: '', label: 'Years of Excellence' },
+  { number: 3, suffix: '', label: 'Projects Completed' },
+  { number: 4, suffix: '', label: 'Years of Excellence' },
   { number: 2, suffix: '', label: 'Cities • Bhilwara & Jaipur' },
 ];
 

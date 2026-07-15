@@ -47,7 +47,7 @@ export default function ContactDial() {
         <a
           className="contact-dial__item w-12 h-12 rounded-full bg-white text-[#0A192F] flex items-center justify-center shadow-md hover:scale-110 transition-transform duration-200 border border-slate-200 hover:text-[#C5A46E] hover:border-[#C5A46E] cursor-pointer"
           style={{ '--i': 1 } as React.CSSProperties}
-          href="tel:+919007030118"
+          href="tel:+919588093005"
           aria-label="Call us"
           title="Call us"
         >
@@ -56,7 +56,7 @@ export default function ContactDial() {
         <a
           className="contact-dial__item w-12 h-12 rounded-full bg-white text-[#0A192F] flex items-center justify-center shadow-md hover:scale-110 transition-transform duration-200 border border-slate-200 hover:text-[#C5A46E] hover:border-[#C5A46E] cursor-pointer"
           style={{ '--i': 2 } as React.CSSProperties}
-          href="sms:+919007030118"
+          href="sms:+919588093005"
           aria-label="Send an SMS"
           title="Send an SMS"
         >
@@ -65,7 +65,7 @@ export default function ContactDial() {
         <a
           className="contact-dial__item w-12 h-12 rounded-full bg-white text-[#0A192F] flex items-center justify-center shadow-md hover:scale-110 transition-transform duration-200 border border-slate-200 hover:text-[#C5A46E] hover:border-[#C5A46E] cursor-pointer"
           style={{ '--i': 3 } as React.CSSProperties}
-          href="mailto:info@camelliagroup.co.in"
+          href="mailto:stepnovapvtltd@gmail.com"
           aria-label="Email us"
           title="Email us"
         >
@@ -74,7 +74,7 @@ export default function ContactDial() {
         <a
           className="contact-dial__item w-12 h-12 rounded-full bg-[#25D366] text-white flex items-center justify-center shadow-md hover:scale-110 transition-transform duration-200 hover:brightness-105 cursor-pointer"
           style={{ '--i': 4 } as React.CSSProperties}
-          href="https://wa.me/919007030118"
+          href="https://wa.me/919588093005"
           target="_blank"
           rel="noopener noreferrer"
           aria-label="Chat on WhatsApp"

@@ -3,21 +3,12 @@ import Link from 'next/link';
 import { ArrowRight } from 'lucide-react';
 
 export default function AboutPage() {
-  const milestones = [
-    { year: "2011", title: "Founded in Bhilwara", desc: "Stepnova Pvt Ltd established with a vision to create institutions of lasting value in Rajasthan." },
-    { year: "2014", title: "First Hotel Property", desc: "Opened Stepnova Heritage Palace in Jaipur — our first 5-star heritage hotel." },
-    { year: "2017", title: "Education Vertical Launch", desc: "Launched Rajasthan Institute of Excellence, our flagship professional college in Bhilwara." },
-    { year: "2019", title: "Entry into Healthcare", desc: "Began construction of Stepnova Multi-Specialty Hospital, marking our entry into quality healthcare." },
-    { year: "2022", title: "Jaipur Corporate Office", desc: "Established our corporate headquarters in Jaipur to support rapid growth across verticals." },
-    { year: "2024", title: "Pan-Rajasthan Presence", desc: "Now operating premium hotels, leading schools, and advanced hospitals across Bhilwara and Jaipur." },
-  ];
-
   return (
     <div className="pt-16">
       {/* Hero */}
       <div className="bg-[#0A192F] text-white py-20 md:py-24">
         <div className="max-w-4xl mx-auto px-6 text-center">
-          <div className="text-[#C5A46E] text-xs tracking-[4px] mb-3">EST. 2011 • RAJASTHAN</div>
+          <div className="text-[#C5A46E] text-xs tracking-[4px] mb-3">EST. 2026 • RAJASTHAN</div>
           <h1 className="section-heading text-6xl md:text-7xl tracking-[-2.4px] font-semibold">A legacy of<br />excellence in Rajasthan.</h1>
           <p className="max-w-md mx-auto mt-6 text-white/80 text-xl">Building responsibly. Designing with soul. Delivering timeless value in Bhilwara and Jaipur.</p>
         </div>
@@ -57,26 +48,6 @@ export default function AboutPage() {
         </div>
       </div>
 
-      {/* Milestones */}
-      <div className="max-w-5xl mx-auto px-6 py-20">
-        <div className="text-center mb-12">
-          <div className="text-[#C5A46E] text-xs tracking-[3px] font-semibold">OUR JOURNEY</div>
-          <h3 className="section-heading mt-2 text-4xl tracking-tight font-semibold">Key Milestones</h3>
-        </div>
-
-        <div className="space-y-4">
-          {milestones.map((m, index) => (
-            <div key={index} className="border-l-4 border-[#C5A46E] bg-white pl-7 py-5 pr-6 rounded-r-2xl flex flex-col md:flex-row gap-3 md:items-center">
-              <div className="font-mono text-[#C5A46E] font-semibold w-20 tracking-tighter text-xl md:text-2xl flex-shrink-0">{m.year}</div>
-              <div>
-                <div className="font-semibold text-xl text-[#0A192F] tracking-tight">{m.title}</div>
-                <div className="text-[#475569] mt-1 pr-2">{m.desc}</div>
-              </div>
-            </div>
-          ))}
-        </div>
-      </div>
-
       {/* Leadership */}
       <div className="bg-white py-16 border-y">
         <div className="max-w-6xl mx-auto px-6">
@@ -95,6 +66,22 @@ export default function AboutPage() {
                   <div className="font-semibold text-xl tracking-tight text-[#0A192F]">{leader.name}</div>
                   <div className="text-[#C5A46E] text-sm font-medium mt-0.5">{leader.role}</div>
                   <p className="mt-4 text-sm text-[#475569] leading-relaxed">{leader.bio}</p>
+                  {'socials' in leader && leader.socials && (
+                    <div className="flex gap-3 mt-5">
+                      <a href={leader.socials.linkedin} target="_blank" rel="noopener noreferrer" className="text-[#0A192F] hover:text-[#C5A46E] transition-colors" aria-label="LinkedIn">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" viewBox="0 0 24 24"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+                      </a>
+                      <a href={leader.socials.instagram} target="_blank" rel="noopener noreferrer" className="text-[#0A192F] hover:text-[#C5A46E] transition-colors" aria-label="Instagram">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                      </a>
+                      <a href={leader.socials.facebook} target="_blank" rel="noopener noreferrer" className="text-[#0A192F] hover:text-[#C5A46E] transition-colors" aria-label="Facebook">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+                      </a>
+                      <a href={leader.socials.x} target="_blank" rel="noopener noreferrer" className="text-[#0A192F] hover:text-[#C5A46E] transition-colors" aria-label="X (Twitter)">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.727-8.835L1.254 2.25H8.08l4.253 5.622L18.244 2.25zm-1.161 17.52h1.833L7.084 4.126H5.117L17.083 19.77z"/></svg>
+                      </a>
+                    </div>
+                  )}
                 </div>
               </div>
             ))}

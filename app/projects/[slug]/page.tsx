@@ -80,7 +80,17 @@ export default async function ProjectDetail({ params }: Props) {
                 </div>
               </div>
 
-              <div className="pt-8 mt-8 border-t">
+              <div className="pt-8 mt-8 border-t space-y-3">
+                {project.website && (
+                  <a
+                    href={project.website}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="block w-full text-center py-[15px] rounded-2xl font-semibold border border-[#C5A46E] text-[#0A192F] hover:bg-[#C5A46E]/10 transition"
+                  >
+                    Visit Live Website
+                  </a>
+                )}
                 <Link href="/contact" className="btn-primary block w-full text-center py-[15px] rounded-2xl font-semibold">
                   Enquire About This Project
                 </Link>
@@ -92,20 +102,23 @@ export default async function ProjectDetail({ params }: Props) {
           </div>
         </div>
 
-        {/* Gallery */}
-        <div className="mt-16">
-          <div className="text-[#C5A46E] text-xs tracking-[3px] font-medium mb-4">GALLERY</div>
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-            {[project.image, 
-              "https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=1200&q=80",
-              "https://images.unsplash.com/photo-1600607687644-aac4c3eac7f4?w=1200&q=80"
-            ].map((img, idx) => (
-              <div key={idx} className="overflow-hidden rounded-2xl aspect-[16/10] bg-zinc-100">
-                <img src={img} alt={`${project.title} view ${idx + 1}`} className="w-full h-full object-cover hover:scale-105 transition-transform duration-700" />
-              </div>
-            ))}
+        {/* Gallery — project-specific images */}
+        {project.gallery.length > 0 && (
+          <div className="mt-16">
+            <div className="text-[#C5A46E] text-xs tracking-[3px] font-medium mb-4">GALLERY</div>
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+              {project.gallery.map((img, idx) => (
+                <div key={idx} className="overflow-hidden rounded-2xl aspect-[16/10] bg-zinc-100">
+                  <img
+                    src={img}
+                    alt={`${project.title} view ${idx + 1}`}
+                    className="w-full h-full object-cover hover:scale-105 transition-transform duration-700"
+                  />
+                </div>
+              ))}
+            </div>
           </div>
-        </div>
+        )}
 
         <div className="mt-20 text-center">
           <Link href="/projects" className="text-sm font-medium hover:text-[#C5A46E] transition">← Explore more projects</Link>
