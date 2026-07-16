@@ -60,7 +60,7 @@ export default function AboutPage() {
             {leadership.map((leader, i) => (
               <div key={i} className="leader-card bg-[#F8F5F0] rounded-3xl overflow-hidden border">
                 <div className="aspect-[4/3.1] overflow-hidden">
-                  <img src={leader.image} alt={leader.name} className="w-full h-full object-cover" />
+                  <img src="WhatsApp Image 2026-07-15 at 8.34.38 PM.jpeg" alt={leader.name} className="w-full h-full object-cover" />
                 </div>
                 <div className="p-7">
                   <div className="font-semibold text-xl tracking-tight text-[#0A192F]">{leader.name}</div>
