@@ -157,34 +157,52 @@ export const projects: Project[] = [
   //   status: "Completed",
   //   address: "Aravalli Foothills, Bhilwara, Rajasthan 311025"
   // },
-  // {
-  //   slug: "stepnova-international-school",
-  //   title: "Stepnova International School",
-  //   location: "Jaipur",
-  //   category: "Education",
-  //   image: "https://images.unsplash.com/photo-1509062522246-3755977927d7?w=1600&q=80",
-  //   area: "3.6 Lakh Sq. Ft.",
-  //   completion: "2025",
-  //   description: "Upcoming world-class IB & Cambridge school with sustainable campus design.",
-  //   longDescription: "Stepnova International School will be Jaipur’s premier international curriculum school. The campus is being developed with a strong focus on sustainability, experiential learning, and global exposure for students.",
-  //   highlights: ["IB & Cambridge curriculum", "Green building design", "Performing arts & innovation hub", "Extensive sports facilities", "Teacher-student ratio 1:10"],
-  //   status: "Under Construction",
-  //   address: "Near Mansarovar, Jaipur, Rajasthan 302020"
-  // },
-  // {
-  //   slug: "stepnova-heart-institute",
-  //   title: "Stepnova Heart & Research Institute",
-  //   location: "Bhilwara",
-  //   category: "Healthcare",
-  //   image: "https://images.unsplash.com/photo-1586773860418-d37222d8fce3?w=1600&q=80",
-  //   area: "1.9 Lakh Sq. Ft.",
-  //   completion: "2024",
-  //   description: "Specialized cardiac care centre with advanced interventional cardiology and research facilities.",
-  //   longDescription: "Stepnova Heart & Research Institute brings world-class cardiac care to the people of Rajasthan. The centre is equipped with the latest cath labs and offers comprehensive heart care from prevention to complex surgeries.",
-  //   highlights: ["Two state-of-the-art cath labs", "Dedicated cardiac ICU", "Preventive cardiology programs", "Clinical research wing", "24×7 cardiac emergency"],
-  //   status: "Completed",
-  //   address: "Gandhi Nagar, Bhilwara, Rajasthan 311001"
-  // },
+  {
+    slug: "Bright-special-school",
+    title: "Bright Special School",
+    location: "Bhilwara",
+    category: "Education",
+    image: "https://images.unsplash.com/photo-1509062522246-3755977927d7?w=1600&q=80",
+     gallery: [
+      "https://plus.unsplash.com/premium_photo-1680807869780-e0876a6f3cd5?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8c2Nob29sfGVufDB8fDB8fHww",
+      "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8c2Nob29sfGVufDB8fDB8fHww",
+      "https://images.unsplash.com/photo-1588075592446-265fd1e6e76f?q=80&w=1472&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      // "https://images.unsplash.com/photo-1542314831-068cd1db6cf9?w=1200&q=80",
+      // "https://images.unsplash.com/photo-1510206650488-19d5fec8325f?w=1200&q=80",
+      // "https://images.unsplash.com/photo-1562564055-71e051d70d78?w=1200&q=80",
+      // "https://images.unsplash.com/photo-1509062522246-3755977927d7?w=1200&q=80",
+    ],
+    area: "3.6 Lakh Sq. Ft.",
+    completion: "2025",
+    description: "Upcoming world-class IB & Cambridge school with sustainable campus design in Bhilwara.",
+    longDescription: "Bright Special School is being developed in Bhilwara with a strong focus on sustainability, experiential learning, and world-class student experiences.",
+    highlights: ["IB & Cambridge curriculum", "Green building design", "Performing arts & innovation hub", "Extensive sports facilities", "Teacher-student ratio 1:10"],
+    status: "Under Construction",
+    address: "A-1127, Sector A, Bapu Nagar, Bhilwara, Rajasthan 311001"
+  },
+  {
+    slug: "stepnova-publicity",
+    title: "Stepnova Publicity",
+    location: "Bhilwara",
+    category: "Healthcare",
+    image: "https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?w=1600&q=80",
+     gallery: [
+      "https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?w=1200&q=80",
+      "https://images.unsplash.com/photo-1557804506-669a67965ba0?w=1200&q=80",
+      "https://images.unsplash.com/photo-1542744173-8e7e53415bb0?w=1200&q=80",
+      "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=1200&q=80",
+      "https://images.unsplash.com/photo-1496317899792-9d7dbcd928a1?w=1200&q=80",
+      "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?w=1200&q=80",
+      "https://images.unsplash.com/photo-1497493292307-31c376b6e479?w=1200&q=80",
+    ],
+    area: "1.9 Lakh Sq. Ft.",
+    completion: "2024",
+    description: "Stepnova Publicity is coming soon in Bhilwara.",
+    longDescription: "Stepnova Publicity will launch soon in Bhilwara, bringing dedicated promotion and communication support for the Stepnova portfolio.",
+    highlights: ["Two state-of-the-art cath labs", "Dedicated cardiac ICU", "Preventive cardiology programs", "Clinical research wing", "24×7 cardiac emergency"],
+    status: "Coming Soon",
+    address: "Gandhi Nagar, Bhilwara, Rajasthan 311001"
+  },
   {
     slug: "bright-steps-child-development-centre",
     title: "Bright Steps Child Development Centre",
@@ -281,7 +299,7 @@ export const offices = [
   },
 ];
 
-export const contactEmail = "stepnovapvtltd@gmail.com";
+export const contactEmail = "ayushrs7023@gmail.com";
 
 export const leadership = [
   {

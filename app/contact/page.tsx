@@ -42,25 +42,41 @@ export default function ContactPage() {
 
     setIsSubmitting(true);
 
-    // Simulate API call
-    await new Promise((resolve) => setTimeout(resolve, 1050));
+    try {
+      const response = await fetch("/api/contact", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+        },
+        body: JSON.stringify(formData),
+      });
 
-    toast.success(
-      "Thank you. We've received your enquiry and will respond within 24 hours.",
-      {
-        description: "Our team in Bhilwara or Jaipur will be in touch shortly.",
-      },
-    );
+      const result = await response.json();
 
-    // Reset form
-    setFormData({
-      name: "",
-      email: "",
-      phone: "",
-      interest: "General Inquiry",
-      message: "",
-    });
-    setIsSubmitting(false);
+      if (!response.ok) {
+        throw new Error(result?.error || "Unable to send enquiry. Please try again later.");
+      }
+
+      toast.success("Thank you. We've received your enquiry.", {
+        description: "Our team will review it and respond shortly.",
+      });
+
+      setFormData({
+        name: "",
+        email: "",
+        phone: "",
+        interest: "General Inquiry",
+        message: "",
+      });
+    } catch (error) {
+      toast.error(
+        error instanceof Error
+          ? error.message
+          : "Unable to send enquiry. Please try again later.",
+      );
+    } finally {
+      setIsSubmitting(false);
+    }
   };
 
   return (
